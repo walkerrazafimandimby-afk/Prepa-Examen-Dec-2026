@@ -1,0 +1,59 @@
+<?php
+
+namespace app\controllers;
+
+use Flight;
+
+use flight\Engine;
+use app\models\ProductModel;
+
+class ProductController
+{
+
+    protected Engine $app;
+
+    public function __construct(Engine $app)
+    {
+        $this->app = $app;
+    }
+
+    public function getAllProducts()
+    {
+
+        $productModel = new ProductModel(Flight::db());
+        $products = $productModel->getAllProducts();
+
+        Flight::render('produits', [
+            'produits' => $products
+        ]);
+
+        // $this->app->render('produits', [
+        //     'produits' => $products
+        // ]);
+    }
+
+    public function getProduct($id)
+    {
+        // $data = ['nom' => $products["nom"], 'description' => $products["description"], 'prix' => $products["prix"], 'image' => $products["image"]];
+
+        $productModel = new ProductModel(Flight::db());
+        $product = $productModel->getProduct($id);
+
+        Flight::render('produit_detail', [
+            'produit' => $product
+        ]);
+
+        // $products_filtered = array_filter($products, function ($data) use ($id) {
+        //     return $data["id"] === (int) $id;
+        // });
+
+        // if ($products_filtered) {
+        //     $product = array_pop($products_filtered);
+        // }
+
+        // $this->app->render('produit_detail', [
+        //     'produit' => $product
+        // ]);
+    }
+
+}
