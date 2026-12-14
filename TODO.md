@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 5 / 6 |
+| 1. Conception de la base | 7 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournle ées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -61,7 +61,7 @@
 | [x] | Modèle logique de données (MLD) rédigé | | fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | fait | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
