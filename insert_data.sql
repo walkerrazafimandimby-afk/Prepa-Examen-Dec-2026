@@ -5,7 +5,8 @@ insert into depot (nom) values
 insert into zone_livraison (nom) values
 ('Analakely'),
 ('Ivandry'),
-('Ambohijatovo');
+('Ambohijatovo'),
+('Ambohimanarina');
 
 insert into trajet (id_depot, id_zone, distance_km) values
 (1, 1, 6),
