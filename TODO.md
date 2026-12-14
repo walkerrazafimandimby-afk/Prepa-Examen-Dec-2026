@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | walker | En cours | Le repository prepa-20261214 n'éxiste pas |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | misaina | fait | Le repository prepa-20261214 n'éxiste pas |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | walker | fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | walker | fait | |
 | [x] | Connexion à la base configurée et testée | walker | fait | |
