@@ -62,7 +62,7 @@
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | fait | |
 | [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Table des pannes de moto (date de début, date de fin) | | fait | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.

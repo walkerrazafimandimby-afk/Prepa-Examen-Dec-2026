@@ -47,7 +47,8 @@ create table tournees (
 
 create table panne (
     id int primary key auto_increment,
-    date_panne date not null,
+    debut_date date not null,
+    fin_date date not null,
     moto_id int not null,
     foreign key (moto_id) references moto(id)
 );
