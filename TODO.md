@@ -30,8 +30,8 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 5 / 6 |
-| 1. Conception de la base | 7 / 8 |
-| 2. Jeu de données de test | / 6 |
+| 1. Conception de la base | 8 / 8 |
+| 2. Jeu de données de test | 2 / 6 |
 | 3. Saisie des tournle ées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -45,25 +45,25 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | fait | |
-| [x] | Connexion à la base configurée et testée | | fait | |
-| [x] | Répartition des tâches entre les deux membres du binôme | | fait | |
-| [x] | Lecture complète du sujet et liste des questions au besoin | | fait | |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | walker | En cours | En attente de l'adresse IP du gitlab |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | walker | fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | walker | fait | |
+| [x] | Connexion à la base configurée et testée | walker | fait | |
+| [x] | Répartition des tâches entre les deux membres du binôme | nous 2 | fait | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | nous 2 | fait | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | fait | |
-| [x] | Modèle conceptuel de données (MCD) dessiné | | fait | |
-| [x] | Modèle logique de données (MLD) rédigé | | fait | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | fait | |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | fait | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | |
-| [x] | Table des pannes de moto (date de début, date de fin) | | fait | |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | fait | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | walker | fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | misaina | fait | |
+| [x] | Modèle logique de données (MLD) rédigé | walker | fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | misaina | fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | walker | fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | misaina | fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) | misaina | fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | misaina | fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,8 +71,8 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Script `insert_data.sql` créé | | fait | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
+| [x] | Script `insert_data.sql` créé | misaina | fait | |
+| [x] | Au moins 4 motos et 4 livreurs | walker | fait | |
 | [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
 | [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
 | [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |

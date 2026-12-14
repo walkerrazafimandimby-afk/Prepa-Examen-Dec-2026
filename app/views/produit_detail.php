@@ -19,14 +19,14 @@
     </header>
 
     <main>
-        <section class="product-detail">
+        <!-- <section class="product-detail">
             <img src="/images/<?= $produit["id"] ?>.jpg" width="300" alt="Produit 1">
             <div class="info">
                 <h1><?= $produit["nom"] ?></h1>
                 <p><?= $produit["description"] ?></p>
                 <p><strong>Prix :</strong> <?= $produit["prix"] ?> Ar</p>
             </div>
-        </section>
+        </section> -->
     </main>
 
     <footer>

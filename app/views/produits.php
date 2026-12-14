@@ -24,17 +24,7 @@
         <h1>Bienvenue sur notre boutique</h1>
         <section class="product-list">
 
-            <?php foreach ($produits as $produit) { ?>
-
-                <article class="product-card">
-                    <a href="/produits/<?= $produit["id"] ?>">
-                        <img src="/images/<?= $produit["id"] ?>.jpg" alt="Produit 1">
-                        <h2><?= $produit["nom"] ?></h2>
-                        <p>Prix : <?= $produit["prix"] ?> Ar</p>
-                    </a>
-                </article>
-
-            <?php } ?>
+            <h2>Page d'accueil</h2>
         </section>
     </main>
     <footer>

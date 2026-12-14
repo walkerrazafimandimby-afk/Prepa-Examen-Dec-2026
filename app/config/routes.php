@@ -14,14 +14,14 @@ use flight\net\Router;
 $router->group('', function (Router $router) use ($app) {
 
 	$router->get('/', function () use ($app) {
-		$app->redirect('/produits');
+		$app->redirect('/accueil');
 	});
 
-	$router->get('/produits', [
+	$router->get('/accueil', [
 		ProductController::class,
 		'getAllProducts'
 	]);
-	$router->get('/produits/@id:[0-9]', [
+	$router->get('/accueil/@id:[0-9]', [
 		ProductController::class,
 		'getProduct'
 	]);

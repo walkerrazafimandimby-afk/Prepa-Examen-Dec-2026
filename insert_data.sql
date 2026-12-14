@@ -17,11 +17,13 @@ insert into moto (libelle, versement_minimum) values
 ('Moto 1', 40000),
 ('Moto 2', 50000),
 ('Moto 3', 45000);
+('Moto 4', 45000);
 
 insert into livreur (nom) values
 ('Rakoto'),
 ('Rabe'),
 ('Soa');
+('Jean');
 
 insert into tournees
 (debut_date, debut_heure, fin_date, fin_heure, livreur_id, moto_id, trajet_id, montant_recette, montant_carburant)
