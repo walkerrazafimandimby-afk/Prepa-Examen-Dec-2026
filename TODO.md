@@ -92,12 +92,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant | | fait | |
-| [x] | 1.a Colonne « kilomètres effectués » | | fait | |
-| [x] | 1.b Colonne « montant recette » | | fait | |
-| [x] | 1.c Colonne « montant carburant » | | fait | |
-| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | fait | |
-| [x] | 3. Total du montant bénéfice par jour | | fait | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | Misaina | fait | |
+| [x] | 1.a Colonne « kilomètres effectués » | Misaina | fait | |
+| [x] | 1.b Colonne « montant recette » | Misaina | fait | |
+| [x] | 1.c Colonne « montant carburant » | Misaina | fait | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Misaina | fait | |
+| [x] | 3. Total du montant bénéfice par jour | Misaina | fait | |
 | [ ] | 4. Tournées les plus rentables par jour | | À faire | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
