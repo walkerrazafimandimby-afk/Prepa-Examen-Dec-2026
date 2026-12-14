@@ -19,3 +19,11 @@ select
 from tournees t
 join moto m on m.id = t.moto_id
 group by m.libelle;
+
+-- 3
+select
+    debut_date as jour,
+    sum(montant_recette - montant_carburant) as benefice_total
+from tournees
+group by debut_date
+order by debut_date;
