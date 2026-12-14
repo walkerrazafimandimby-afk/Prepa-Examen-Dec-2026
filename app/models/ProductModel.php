@@ -6,12 +6,14 @@ class ProductModel
 {
     private $db;
 
-    public function __construct($db) {
+    public function __construct($db)
+    {
         $this->db = $db;
     }
 
-    public function getAllProducts() {
-        $stmt = $this->db->query("select * from produits");
+    public function getAllProducts()
+    {
+        $stmt = $this->db->query("select * from tournees");
         return $stmt->fetchAll();
     }
     // public function getAllProducts()
@@ -39,20 +41,20 @@ class ProductModel
     //     return $produits;
     // }
 
-    public function getProduct($id)
-    {
-        $sql = "select * from produits where id=%d limit 1";
-        $sql = sprintf($sql, (int)$id);
-        $stmt = $this->db->query($sql);
-        return $stmt->fetch();
+    //public function getProduct($id)
+    //{
+    //$sql = "select * from produits where id=%d limit 1";
+    //$sql = sprintf($sql, (int)$id);
+    //$stmt = $this->db->query($sql);
+    //return $stmt->fetch();
 
-        // $produits = $this->getAllProducts();
+    // $produits = $this->getAllProducts();
 
-        // foreach ($produits as $produit) {
-        //     if ($produit['id'] == $id) {
-        //         return $produit;
-        //     }
-        // }
-        // return null;
-    }
+    // foreach ($produits as $produit) {
+    //     if ($produit['id'] == $id) {
+    //         return $produit;
+    //     }
+    // }
+    // return null;
+    //}
 }
