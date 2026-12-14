@@ -96,10 +96,9 @@ values
 ('2026-12-02', '13:00:00', '2026-12-02', '15:00:00', 3, 3, 1, 28000, 5000),
 ('2026-12-03', '08:00:00', '2026-12-03', '10:00:00', 3, 1, 3, 15000, 4000);
 
-insert into panne (date_panne, moto_id) values
-('2026-12-03', 2),
-('2026-12-04', 2),
-('2026-12-10', 3);
+insert into panne (debut_date, fin_date, moto_id) values
+('2026-12-03', '2026-12-04', 2),
+('2026-12-10', '2026-12-10', 3);
 
 insert into taux_salaire (date_effet, taux_eleve, taux_faible) values
 ('2026-01-01', 25, 8);
