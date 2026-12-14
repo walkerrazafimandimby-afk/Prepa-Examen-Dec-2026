@@ -18,7 +18,7 @@
 | Étudiant 1 : nom, prenom | Razafimandimby  Walker |
 | Étudiant 1 : numéro étudiant | 4789  |
 | Étudiant 1 : user Git | walkerrazafimandimby-afk  |
-| Étudiant 2 : nom, prenom | Robson Rado Misaina Henintsoa |
+| Étudiant 2 : nom, prenom | Robson Rado Henintsoa Misaina |
 | Étudiant 2 : numéro étudiant | 4848 |
 | Étudiant 2 : user Git | HenintsoaMisaina |
 | SGBD choisi: | MySQL |
