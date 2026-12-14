@@ -11,3 +11,11 @@ join moto m on m.id = t.moto_id
 join livreur l on l.id = t.livreur_id
 join trajet tr on tr.id = t.trajet_id
 order by t.debut_date, m.libelle;
+
+-- 2. Total du bénéfice par moto
+select
+    m.libelle as moto,
+    sum(t.montant_recette - t.montant_carburant) as benefice_total
+from tournees t
+join moto m on m.id = t.moto_id
+group by m.libelle;
