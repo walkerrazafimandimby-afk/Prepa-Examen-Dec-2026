@@ -53,6 +53,12 @@ create table panne (
     foreign key (moto_id) references moto(id)
 );
 
+create table taux_salaire (
+    id int primary key auto_increment,
+    date_effet date not null,
+    taux_eleve double not null,
+    taux_faible double not null
+);
 
 insert into depot (nom) values
 ('Depot Andravoahangy'),
@@ -94,3 +100,6 @@ insert into panne (date_panne, moto_id) values
 ('2026-12-03', 2),
 ('2026-12-04', 2),
 ('2026-12-10', 3);
+
+insert into taux_salaire (date_effet, taux_eleve, taux_faible) values
+('2026-01-01', 25, 8);
