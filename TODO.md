@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | walker | En cours | En attente de l'adresse IP du gitlab |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | walker | En cours | Le repository prepa-20261214 n'éxiste pas |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | walker | fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | walker | fait | |
 | [x] | Connexion à la base configurée et testée | walker | fait | |
@@ -76,7 +76,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | walker | fait | |
 | [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | walker | fait | |
 | [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | walker | fait | |
 
 ## 3. Saisie des tournées
 
