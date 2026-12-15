@@ -27,3 +27,17 @@ select
 from tournees
 group by debut_date
 order by debut_date;
+
+
+4--
+select
+    t.debut_date as jour,
+    t.id as tournee,
+    t.montant_recette - t.montant_carburant as benefice
+from tournees t
+where t.montant_recette - t.montant_carburant = (
+    select max(t2.montant_recette - t2.montant_carburant)
+    from tournees t2
+    where t2.debut_date = t.debut_date
+)
+order by t.debut_date;

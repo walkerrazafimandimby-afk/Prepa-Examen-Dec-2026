@@ -98,7 +98,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | 1.c Colonne « montant carburant » | Misaina | fait | |
 | [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Misaina | fait | |
 | [x] | 3. Total du montant bénéfice par jour | Misaina | fait | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [x] | 4. Tournées les plus rentables par jour | Misaina | fait | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
