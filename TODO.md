@@ -85,7 +85,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Formulaire de saisie : date et heure de début | walker | fait | |
 | [x] | Formulaire de saisie : date et heure de fin | walker | fait | |
 | [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | walker | fait | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
+| [x] | Formulaire de saisie : montant du carburant | walekr | fait | |
 | [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
 
 ## 4. Requêtes : bénéfices et rentabilité

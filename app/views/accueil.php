@@ -42,9 +42,12 @@
                 <input type="time" name="finHeure" id="fin-heure">
                 <br>
 
-
                 <label for="recette">Montant de la recette</label>
                 <input type="number" name="recette" id="recette">
+                <br>
+
+                <label for="carburant">Montant de carburant</label>
+                <input type="number" name="carburant" id="carburant">
                 <br>
 
             </form>
