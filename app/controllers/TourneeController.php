@@ -17,43 +17,55 @@ class TourneeController
         $this->app = $app;
     }
 
-    public function getAllTournees()
-    {
+    // public function getAllTournees()
+    // {
 
+    //     $TourneeModel = new TourneeModel(Flight::db());
+    //     $tournees = $TourneeModel->getAllTournees();
+
+    //     Flight::render('accueil', [
+    //         'accueil' => $tournees
+    //     ]);
+
+    //     // $this->app->render('produits', [
+    //     //     'produits' => $products
+    //     // ]);
+    // }
+
+    public function accueil()
+    {
         $TourneeModel = new TourneeModel(Flight::db());
-        $tournees = $TourneeModel->getAllTournees();
+        $livreurs = $TourneeModel->getAllLivreurs();
+        $motos = $TourneeModel->getAllMoto();
 
         Flight::render('accueil', [
-            'accueil' => $tournees
+            'livreurs' => $livreurs,
+            'motos' => $motos
         ]);
-
-        // $this->app->render('produits', [
-        //     'produits' => $products
-        // ]);
     }
 
     // public function getProduct($id)
     // {
-        // $data = ['nom' => $products["nom"], 'description' => $products["description"], 'prix' => $products["prix"], 'image' => $products["image"]];
+    // $data = ['nom' => $products["nom"], 'description' => $products["description"], 'prix' => $products["prix"], 'image' => $products["image"]];
 
-        // $TourneeModel = new TourneeModel(Flight::db());
-        // $product = $TourneeModel->getProduct($id);
+    // $TourneeModel = new TourneeModel(Flight::db());
+    // $product = $TourneeModel->getProduct($id);
 
-        // Flight::render('produit_detail', [
-        //     'produit' => $product
-        // ]);
+    // Flight::render('produit_detail', [
+    //     'produit' => $product
+    // ]);
 
-        // $products_filtered = array_filter($products, function ($data) use ($id) {
-        //     return $data["id"] === (int) $id;
-        // });
+    // $products_filtered = array_filter($products, function ($data) use ($id) {
+    //     return $data["id"] === (int) $id;
+    // });
 
-        // if ($products_filtered) {
-        //     $product = array_pop($products_filtered);
-        // }
+    // if ($products_filtered) {
+    //     $product = array_pop($products_filtered);
+    // }
 
-        // $this->app->render('produit_detail', [
-        //     'produit' => $product
-        // ]);
+    // $this->app->render('produit_detail', [
+    //     'produit' => $product
+    // ]);
     // }
 
 }

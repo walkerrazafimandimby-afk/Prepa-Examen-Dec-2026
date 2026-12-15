@@ -11,9 +11,21 @@ class TourneeModel
         $this->db = $db;
     }
 
-    public function getAllTournees()
+    // public function getAllTournees()
+    // {
+    //     $stmt = $this->db->query("select * from tournees");
+    //     return $stmt->fetchAll();
+    // }
+
+    public function getAllLivreurs()
     {
-        $stmt = $this->db->query("select * from tournees");
+        $stmt = $this->db->query("select * from livreur");
+        return $stmt->fetchAll();
+    }
+
+    public function getAllMoto()
+    {
+        $stmt = $this->db->query("select * from moto");
         return $stmt->fetchAll();
     }
 

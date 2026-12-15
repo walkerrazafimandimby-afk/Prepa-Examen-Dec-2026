@@ -12,9 +12,9 @@
     <header>
         <div class="container">
             <nav>
-                <a href="index.html" class="logo">E-Varotra</a>
+                <a href="/" class="logo">E-Varotra</a>
                 <ul class="menu">
-                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="/">Accueil</a></li>
                 </ul>
             </nav>
         </div>
@@ -49,6 +49,24 @@
                 <label for="carburant">Montant de carburant</label>
                 <input type="number" name="carburant" id="carburant">
                 <br>
+
+                <label for="livreur">Choix du livreur</label>
+                <select name="livreur" id="livreur">
+                    <?php foreach ($livreurs as $livreur) { ?>
+                        <option value="<?= $livreur['id'] ?>">
+                            <?= $livreur['nom'] ?>
+                        </option>
+                    <?php } ?>
+                </select>
+
+                <label for="moto">Choix de la moto</label>
+                <select name="moto" id="moto">
+                    <?php foreach ($motos as $key => $moto) { ?>
+                        <option value="<?= $moto['id'] ?>">
+                            <?= $moto['libelle'] ?>
+                        </option>
+                    <?php } ?>
+                </select>
 
             </form>
 

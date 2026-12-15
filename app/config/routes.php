@@ -19,7 +19,7 @@ $router->group('', function (Router $router) use ($app) {
 
 	$router->get('/accueil', [
 		TourneeController::class,
-		'getAllTournees'
+		'accueil'
 	]);
 
 	// $router->get('/accueil/@id:[0-9]', [
