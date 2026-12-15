@@ -27,13 +27,21 @@
             <h2>Page d'accueil</h2>
 
             <form action="/tournee" method="post">
+
                 <label for="debut-date">Date de début</label>
                 <input type="date" name="debutDate" id="debut-date">
                 <br>
                 <label for="debut-heure">Heure de debut</label>
                 <input type="time" name="debutHeure" id="debut-heure">
                 <br>
-                <label for=""></label>
+
+                <label for="fin-date">Date de fin</label>
+                <input type="date" name="finDate" id="fin-date">
+                <br>
+                <label for="fin-heure">Heure de fin</label>
+                <input type="time" name="finHeure" id="fin-heure">
+                <br>
+
             </form>
 
         </section>
