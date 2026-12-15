@@ -32,7 +32,7 @@
 | 0. Préparation | 5 / 6 |
 | 1. Conception de la base | 8 / 8 |
 | 2. Jeu de données de test | 4 / 6 |
-| 3. Saisie des tournle ées | / 5 |
+| 3. Saisie des tournle ées | 5 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |

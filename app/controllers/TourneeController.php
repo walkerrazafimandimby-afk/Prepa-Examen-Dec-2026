@@ -5,9 +5,9 @@ namespace app\controllers;
 use Flight;
 
 use flight\Engine;
-use app\models\ProductModel;
+use app\models\TourneeModel;
 
-class ProductController
+class TourneeController
 {
 
     protected Engine $app;
@@ -20,11 +20,11 @@ class ProductController
     public function getAllTournees()
     {
 
-        $productModel = new ProductModel(Flight::db());
-        $products = $productModel->getAllTournees();
+        $TourneeModel = new TourneeModel(Flight::db());
+        $tournees = $TourneeModel->getAllTournees();
 
         Flight::render('accueil', [
-            'accueil' => $products
+            'accueil' => $tournees
         ]);
 
         // $this->app->render('produits', [
@@ -36,8 +36,8 @@ class ProductController
     // {
         // $data = ['nom' => $products["nom"], 'description' => $products["description"], 'prix' => $products["prix"], 'image' => $products["image"]];
 
-        // $productModel = new ProductModel(Flight::db());
-        // $product = $productModel->getProduct($id);
+        // $TourneeModel = new TourneeModel(Flight::db());
+        // $product = $TourneeModel->getProduct($id);
 
         // Flight::render('produit_detail', [
         //     'produit' => $product

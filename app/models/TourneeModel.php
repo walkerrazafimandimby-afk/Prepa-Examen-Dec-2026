@@ -2,7 +2,7 @@
 
 namespace app\models;
 
-class ProductModel
+class TourneeModel
 {
     private $db;
 
@@ -16,6 +16,7 @@ class ProductModel
         $stmt = $this->db->query("select * from tournees");
         return $stmt->fetchAll();
     }
+
     // public function getAllProducts()
     // {
     //     $produits = [

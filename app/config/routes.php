@@ -1,6 +1,6 @@
 <?php
 
-use app\controllers\ProductController;
+use app\controllers\TourneeController;
 use app\middlewares\SecurityHeadersMiddleware;
 use flight\Engine;
 use flight\net\Router;
@@ -18,22 +18,22 @@ $router->group('', function (Router $router) use ($app) {
 	});
 
 	$router->get('/accueil', [
-		ProductController::class,
+		TourneeController::class,
 		'getAllTournees'
 	]);
-	
+
 	// $router->get('/accueil/@id:[0-9]', [
-	// 	ProductController::class,
+	// 	TourneeController::class,
 	// 	'getProduct'
 	// ]);
 
 	// $router->get('/produits', [
-	// 	ProductController::class,
+	// 	TourneeController::class,
 	// 	'getAllProducts'
 	// ]);
 
 	// $router->get('/produits/@id:[0-9]', [
-	// 	ProductController::class,
+	// 	TourneeController::class,
 	// 	'getProduct'
 	// ]);
 
