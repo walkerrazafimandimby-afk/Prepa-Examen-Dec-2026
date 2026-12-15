@@ -1,5 +1,6 @@
 <?php
 
+use app\controllers\MotoController;
 use app\controllers\TourneeController;
 use app\middlewares\SecurityHeadersMiddleware;
 use flight\Engine;
@@ -20,6 +21,11 @@ $router->group('', function (Router $router) use ($app) {
 	$router->get('/accueil', [
 		TourneeController::class,
 		'accueil'
+	]);
+
+	$router->get('/moto', [
+		MotoController::class,
+		'moto'
 	]);
 
 	// $router->get('/accueil/@id:[0-9]', [
