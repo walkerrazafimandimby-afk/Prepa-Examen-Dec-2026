@@ -19,12 +19,13 @@ $router->group('', function (Router $router) use ($app) {
 
 	$router->get('/accueil', [
 		ProductController::class,
-		'getAllProducts'
+		'getAllTournees'
 	]);
-	$router->get('/accueil/@id:[0-9]', [
-		ProductController::class,
-		'getProduct'
-	]);
+	
+	// $router->get('/accueil/@id:[0-9]', [
+	// 	ProductController::class,
+	// 	'getProduct'
+	// ]);
 
 	// $router->get('/produits', [
 	// 	ProductController::class,

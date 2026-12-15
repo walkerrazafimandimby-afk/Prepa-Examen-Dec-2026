@@ -25,6 +25,17 @@
         <section class="product-list">
 
             <h2>Page d'accueil</h2>
+
+            <form action="/tournee" method="post">
+                <label for="debut-date">Date de début</label>
+                <input type="date" name="debutDate" id="debut-date">
+                <br>
+                <label for="debut-heure">Heure de debut</label>
+                <input type="time" name="debutHeure" id="debut-heure">
+                <br>
+                <label for=""></label>
+            </form>
+
         </section>
     </main>
     <footer>

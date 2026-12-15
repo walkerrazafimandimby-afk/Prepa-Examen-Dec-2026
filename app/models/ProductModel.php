@@ -11,7 +11,7 @@ class ProductModel
         $this->db = $db;
     }
 
-    public function getAllProducts()
+    public function getAllTournees()
     {
         $stmt = $this->db->query("select * from tournees");
         return $stmt->fetchAll();

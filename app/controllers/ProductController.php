@@ -17,14 +17,14 @@ class ProductController
         $this->app = $app;
     }
 
-    public function getAllProducts()
+    public function getAllTournees()
     {
 
         $productModel = new ProductModel(Flight::db());
-        $products = $productModel->getAllProducts();
+        $products = $productModel->getAllTournees();
 
-        Flight::render('produits', [
-            'produits' => $products
+        Flight::render('accueil', [
+            'accueil' => $products
         ]);
 
         // $this->app->render('produits', [
@@ -32,16 +32,16 @@ class ProductController
         // ]);
     }
 
-    public function getProduct($id)
-    {
+    // public function getProduct($id)
+    // {
         // $data = ['nom' => $products["nom"], 'description' => $products["description"], 'prix' => $products["prix"], 'image' => $products["image"]];
 
-        $productModel = new ProductModel(Flight::db());
-        $product = $productModel->getProduct($id);
+        // $productModel = new ProductModel(Flight::db());
+        // $product = $productModel->getProduct($id);
 
-        Flight::render('produit_detail', [
-            'produit' => $product
-        ]);
+        // Flight::render('produit_detail', [
+        //     'produit' => $product
+        // ]);
 
         // $products_filtered = array_filter($products, function ($data) use ($id) {
         //     return $data["id"] === (int) $id;
@@ -54,6 +54,6 @@ class ProductController
         // $this->app->render('produit_detail', [
         //     'produit' => $product
         // ]);
-    }
+    // }
 
 }

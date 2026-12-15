@@ -5,7 +5,7 @@ require __DIR__ . '/../vendor/autoload.php';
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
 
 Flight::route('GET /', function () {
-  Flight::redirect('/produits');
+  Flight::redirect('/accueil');
   exit;
 });
 
